@@ -85,3 +85,16 @@ The sample application has the following steps
      On completion the following line is printed in GNS-Terminal
      
      `Basic GNS CS test successful` 
+
+
+## Stopping GNS and CNS
+
+Stop GNS and context service as follows.
+
+1. In GNS-Terminal
+
+    `bin/gpServer.sh -DgigapaxosConfig=conf/gnsserver.1localCS.properties stop all`
+
+2. In CNS-Terminal
+
+    `python ./scripts/StopContextService.py`
