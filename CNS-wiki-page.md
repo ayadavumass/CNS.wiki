@@ -34,6 +34,7 @@ The sample application has the following steps
     `python ./scripts/StartContextService.py locationSingleNodeConf <mysqlusername> <mysqlpassword>`
 
 6. The following printed line in the CNS-Terminal indicates that local CNS has successfully started.
+
     `#############Context service started##############`
 
 ## Running GNS locally
