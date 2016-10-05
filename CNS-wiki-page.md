@@ -24,12 +24,12 @@ The sample application has the following steps
 
     `ant jar`
 
-All the jars are created in the `release` directory.
+    All the jars are created in the `release` directory.
 
 
 5. Run a local CNS. 
 
-Running CNS requires mysql on the local machine and a mysql username and password.
+    Running CNS requires mysql on the local machine and a mysql username and password.
 
     `python ./scripts/StartContextService.py locationSingleNodeConf <mysqlusername> <mysqlpassword>`
 
